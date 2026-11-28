@@ -1,5 +1,7 @@
 # oPin
 
+**Try it: <https://opin.nevermindmmb.workers.dev>** (the author's own copy, to look around; for everyday use, run your own copy, see "Run your own copy").
+
 oPin is one map for places from many sources: Apple Maps, Google Maps and other
 map apps, map files and spreadsheets, and posts from Instagram, TikTok, YouTube
 and Facebook. Free, no account, and your pins stay on your phone. (It was formerly Insta Pinmap.)
@@ -368,9 +370,9 @@ Over the limit, the helper answers "Too many requests. Wait a minute and try aga
 
 - **Made for personal use.** This is a hobby project, not a product or a
   service. No warranty, no support, use at your own risk (see "License").
-- **Don't use someone else's copy.** Do not use another person's deployment (their
-  address) or their Cloudflare account or credentials. Deploy your own copy as
-  described above.
+- **Everyday use on your own copy.** The link at the top is the author's personal
+  copy, there to try oPin. Don't use another person's Cloudflare account or
+  credentials; deploy your own copy as described above.
 - **Instagram:** reading a post uses an unofficial way Instagram shows post
   previews to search engines. It can stop working at any time and may not be in
   line with Instagram's terms. Use it only for posts you save for yourself, at
